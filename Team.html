@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="content-type" content="text/html"; charset="UTF-8">
+   <meta name="viewport" content="width=device-width, intial-scale=1.0"/>
+   <title>MYDIN</title>
+   <link rel="stylesheet" href="style/style 4.css">
+   <style>
+
+         .section-details h2 {
+            font-size: 2rem;
+            text-align: center;
+            color: white;
+            margin-top: 20px;
+            margin-bottom: 6px;
+         }
+
+        .section-details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 32px;
+            padding: 32px;
+         }
+
+            .media-grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+                gap: 32px;
+                padding: 32px;
+            }
+
+            .media-card {
+                background: #f4f4f4;
+                border-radius: 16px;
+                box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+                overflow: hidden;
+                display: flex;
+                flex-direction: column;
+                transition: transform 0.2s, box-shadow 0.2s;
+                height: 100%; /* Make card fill the grid cell */
+            }
+
+            .media-card:hover {
+                transform: translateY(-6px) scale(1.03);
+                box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+            }
+
+            .media-card img {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                display: block;
+                border-top-left-radius: 16px;
+                border-top-right-radius: 16px;
+                flex-shrink: 0;
+            }
+
+            .media-card-body {
+                padding: 18px 16px 16px 16px;
+                flex: 1 1 auto; /* Allow body to grow and fill remaining space */
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+            }
+
+            .media-card h3 {
+                margin: 4px 0 4px;
+                font-size: 1.2rem;
+                color: #3c3c3a;
+                text-align: center;
+            }
+
+            .media-card p {
+                color: #3c3c3a;
+                font-size: 0.9rem;
+                margin-bottom: 2px;
+                text-align: center;
+            }
+   </style>
+
+</head>
+<body>
+
+ <nav class="navbar">
+   <ul>
+      <li><a href="details.html">Home</a></li>
+
+     
+             <li class="dropdown">
+               <a href="Service.html">Services</a>
+               <div class="dropdown-content">
+                  <a href="Donation.html">Donations of Orphans</a>
+                  <a href="clothes.html">Clothes</a>
+                  <a href="Food&Drinks.html">Food&Drinks</a>
+                  <a href="time.html">Campaign Period</a>
+               </div>
+            </li>
+               
+               
+             <li class="dropdown">
+               <a href="details.html">Campaign Details</a>
+               <div class="dropdown-content">
+                  <a href="Objective.html">Objective</a>
+                  <a href="Initiatives.html">Initiatives</a>
+                  <a href="Team.html">Team</a>
+                  <a href="multimedia content.html"> Multimedia Content</a>
+                  <a href="location.html">Location</a>
+                  <a href="activities.html">Activities</a>
+               </div>
+            </li>
+            
+            
+            
+            <li class="dropdown">
+               <a href="contact.html">Contact Us</a>
+    </ul>
+</nav>
+
+<section class="section-details">
+        <h2> Team </h2>
+
+        <section class="media-grid">
+        <div class="media-card" data-category="media">
+            <img src="images/Team picture 1.jpg" alt="Team">
+                <h3> NAME: FARADIYA EMALIN BINTI MUHAMAD</h3>
+                <p> STUDENT ID :2025485904 
+                     </p>
+            </a>
+        </div>
+
+         <div class="media-card" data-category="media">
+            <img src="images/Team picture 2.jpg" alt="Time">
+                <h3>NAME: VELANTINY MAYAH ANAK UNGGAH </h3>
+                <p> STUDENT ID: 2025428532
+                     </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="images/Team picture 3.jpg" alt="Time">
+                <h3> NAME: AZREN SHAHMEERA BINTI ABDULLAH</h3>
+                <p> STUDENT ID: 2025472044
+                    </p>
+            </a>
+        </div>
+
+        <div class="media-card" data-category="media">
+            <img src="images/Team picture 4.jpg" alt="Time">
+                <h3> NAME: ANIS HUMAIRA HANI BINTI AZIZAN</h3>
+                <p> STUDENT ID: 2025433734
+                    
+                 </p>
+            </a>
+        </div>
+
+
+</section>
+
+<footer>
+     ©2026 Mydin Malaysia. All rights reserved. For education purpose. IML 470 Assignment. 17/7/2026.
+</footer>
+
+</body>
+</html>

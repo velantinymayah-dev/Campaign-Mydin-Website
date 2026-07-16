@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="content-type" content="text/html"; charset="UTF-8">
+   <meta name="viewport" content="width=device-width, intial-scale=1.0"/>
+   <title>MYDIN</title>
+   <link rel="stylesheet" href="style/style.css">
+   <style>
+
+      .section-details h2 {
+        font-size: 2rem;
+        text-align:center;
+        color: white;
+        margin-top: 20px;
+        margin-bottom: 6px;
+      }
+
+      .section-details-grid {
+        display: grid;
+        grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+        gap: 32px;
+        padding: 32px;
+      }
+
+      .media-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 32px;
+        padding: 32px;
+      }
+
+      .media-card {
+        background: #f4f4f4;
+        border-radius: 16px;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.2s, box-shadow 0.2s;
+        height: 100%;/* Make card fill the grid cell */
+      }
+
+      .media-card:hover {
+        transform:translateY(-6px) scale(1.03);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+      }
+
+      .media-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        display: block;
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
+        flex-shrink: 0;
+      }
+
+      .media-card-body {
+        padding: 18px 16px 16px 16px;
+        flex: 1 1 auto;/* Allow body to grow and fill remaining space*/
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .media-card h3 {
+        margin: 4px 0 4px;
+        font-size: 1.2rem;
+        color: #3c3c3a;
+        text-align: center;
+      }
+
+      .media-card p {
+        color: #3c3c3a;
+        font-size: 0.9rem;
+        margin-bottom: 2px;
+        text-align: center;
+      }
+    </style>
+
+</head>
+<body>
+
+ <nav class="navbar">
+   <ul>
+      <li><a href="index.html">Home</a></li>
+
+     
+            <li class="dropdown">
+               <a href="Service.html">Services</a>
+               <div class="dropdown-content">
+                  <a href="Donation.html">Donations of Orphans</a>
+                  <a href="clothes.html">Clothes</a>
+                  <a href="Food&Drink.html">Food&Drinks</a>
+                  <a href="time.html">Campaign Period</a>
+               </div>
+            </li>
+               
+             <li class="dropdown">
+               <a href="details.html">Campaign Details</a>
+               <div class="dropdown-content">
+                  <a href="Objective.html">Objective</a>
+                  <a href="Initiatives.html">Initiatives</a>
+                  <a href="Team.html">Team</a>
+                  <a href="multimedia content.html"> Multimedia Content</a>
+                  <a href="location.html">Location</a>
+                  <a href="activities.html">Activities</a>
+               </div>
+            </li>
+            
+            
+            
+            <li class="dropdown">
+               <a href="contact.html">Contact Us</a>
+    </ul>
+</nav>
+
+<section class="section-details">
+    <h2> CLOTHES </h2>
+
+    <section class="media-grid">
+    <div class="media-card" data-category="media">
+      <img src="images/boy.jpeg" alt="A New Outfit, A New Smile">
+        <h3> A New Outfit, A New Smile </h3>
+        <p> Every clothing donation brings more than just new attire. It provides confidence, dignity, and hope for orphaned children.</p>
+      </a>
+    </div>
+
+     <div class="media-card" data-category="media">
+      <img src="images/choosingcloth.jpeg" alt="Helping Every Child Dress with Confidence">
+        <h3> Helping Every Child Dress with Confidence </h3>
+        <p> Orphaned children are given the opportunity to choose new clothing that meets their needs, vringing comfort, confidence, and happiness for a brighter future.</p>
+      </a>
+    </div>
+
+     <div class="media-card" data-category="media">
+      <img src="images/rayashopping.jpeg" alt="Celebrating Raya with Care and Compassion">
+        <h3> Celebrating Raya with Care and Compassion </h3>
+        <p> Brings orphaned children together to celebrate the festive season by providing new Raya clothing and creating a joyful memories.</p>
+      </a>
+    </div>
+
+     <div class="media-card" data-category="media">
+      <img src="images/students.jpeg" alt="Supporting Students, Building Brighter Futures">
+        <h3> Supporting Students, Building Brighter Futures </h3>
+        <p> Supporting orphanage students with care, compassion, and essential clothing for a brighter tomorrow.</p>
+      </a>
+    </div>
+
+
+</section>
+
+<footer>
+    ©2026 Mydin Malaysia. All rights reserved. For education purpose. IML 470 Assignment. 17/7/2026.
+</footer>
+
+</body>
+</html>
+
+

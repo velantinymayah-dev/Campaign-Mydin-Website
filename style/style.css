@@ -1,0 +1,174 @@
+* { 
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+/* nota untuk saya */
+/* untuk buat nota, tekan ctrl + / (slash) */
+    body {
+        font-family: 'Courier New', Courier;
+         background: linear-gradient(rgba(43, 43, 35, 0.548),rgba(26, 26, 17, 0.521)),
+         url(../images/Orphans\ picture\ .jpeg) no-repeat center center/cover;
+     }
+     
+/* kalau options x muncul, cuba guna ../  */
+     .navbar {
+        background-color: #1248db;
+        padding: 15px 0;
+        text-align: center;
+     }
+
+     .navbar ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap:wrap;
+        margin: 0;
+        padding: 0;
+     }
+
+     .navbar ul li {
+        position: relative;
+     }
+
+     .navbar ul li a {
+        color: #ffffff;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px; 
+        padding: 10px 15px;
+        display: block;
+     }
+
+     .navbar ul li a:hover {
+        background-color: #e615b1; 
+        color: #ffffff;
+     }
+
+     .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left:0;
+      background-color: #df0caa;
+      box-shadow: 0px 8px 16px black (0, 0, 0, 0.2);
+      min-width: 160px;
+      z-index: 999;
+      border-radius: 5px;
+      text-align: left;
+     }
+
+     .dropdown-content a{
+      color: #886945;
+      padding: 10px 15px;
+      text-decoration: none;
+      display: block;
+      font-size: 14px;
+     }
+   
+     .dropdown-content a:hover{
+      background-color: #886945;
+     }
+
+     .dropdown:hover .dropdown-content {
+      display: block;
+     }
+
+     .home-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 50px;
+        flex-wrap: wrap;
+     }
+
+     .home-content {
+        flex: 1; 
+        min-width: 280px;
+        max-width: 600px;
+     }
+
+     .home-content h2{
+        font-size: 1.7rem;
+     }
+     
+     .home-content h1 {
+        font-size: 2rem;
+        margin:10px 0;
+     }
+
+     .highlight {
+        color: #f7f3ea;
+     }
+
+     .home-content p {
+        margin: 20px 0;
+        font-size: 1.5rem; 
+     }
+    
+     .btn-group { 
+        display: flex; 
+        gap: 20px;
+        padding-top: 20px;
+     }
+
+     .btn, .btn-outline {
+        padding: 10px 20px;
+        border: none; 
+        cursor: pointer; 
+        text-decoration: none; 
+        font-weight: bold; 
+        border-radius: 5px;
+
+       }
+
+     .btn {
+        background-color: #ffffff;
+        color: #1ea0d3; 
+     }
+
+     .btn-outline { 
+        border: 2px solid #f7f3ea;
+        color: #17bedb; 
+     }
+
+     .btn:hover, .btn-outline :hover {
+        background-color: #f7f3ea; 
+        color: #0ca3df; 
+      }
+
+      .home image {
+        flex: 1;
+        text-align: center;
+        min-width: 250px;
+        margin-top: 20px;
+        margin-bottom: 20px
+        }
+
+        .home-image img {
+            width: 180px; 
+            height: 180px; 
+            object-fit: cover; 
+            border-radius: 50%;
+            border: 5px solid white;
+        }
+
+        footer {
+            background-color: #1937db; 
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        @media screen and (max-width: 768px) {
+            .home-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .btn-group{
+                justify-content: center; 
+            }
+        }
